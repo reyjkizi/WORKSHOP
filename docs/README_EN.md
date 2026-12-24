@@ -11,6 +11,8 @@ Five shifts. Eight repair orders. One small business to keep afloat.
 [![CMake](https://img.shields.io/badge/CMake-3.20%2B-064F8C?logo=cmake&logoColor=white)](#build-and-run)
 [![Languages](https://img.shields.io/badge/Language-EN%20%7C%20RU-687386)](#language)
 
+[![Download game](https://img.shields.io/badge/Download-Windows%20x64-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/reyjkizi/WORKSHOP/releases/download/v1.1.0/WORKSHOP-Windows-x64.zip)
+
 [Gameplay](#gameplay) · [Build](#build-and-run) · [Architecture](#architecture) · [Testing](#testing) · [Русская версия](../README.md)
 
 </div>
@@ -51,6 +53,8 @@ Select **8. Language / Язык** in the main menu. All regular menus, parts, or
 ![Russian repair desk, captured console output](repair-desk-ru.png)
 
 ## Build and run
+
+**Ready-to-play Windows build:** [download the ZIP](https://github.com/reyjkizi/WORKSHOP/releases/download/v1.1.0/WORKSHOP-Windows-x64.zip), extract it, and run `workshop.exe`. Visual Studio is not required.
 
 Requirements: a C++17 compiler and CMake 3.20 or newer. No third-party runtime dependencies.
 
