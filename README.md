@@ -12,6 +12,8 @@
 [![CMake](https://img.shields.io/badge/CMake-3.20%2B-064F8C?logo=cmake&logoColor=white)](#сборка-и-запуск)
 [![Языки](https://img.shields.io/badge/Language-RU%20%7C%20EN-687386)](#язык)
 
+[![Скачать игру](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B8%D0%B3%D1%80%D1%83-Windows%20x64-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/reyjkizi/WORKSHOP/releases/download/v1.1.0/WORKSHOP-Windows-x64.zip)
+
 [Игровой процесс](#игровой-процесс) · [Запуск](#сборка-и-запуск) · [Архитектура](#архитектура) · [Тестирование](#тестирование) · [English version](docs/README_EN.md)
 
 </div>
@@ -52,6 +54,8 @@
 ![Английская версия интерфейса](docs/repair-desk-en.png)
 
 ## Сборка и запуск
+
+**Готовая версия для Windows:** [скачайте ZIP](https://github.com/reyjkizi/WORKSHOP/releases/download/v1.1.0/WORKSHOP-Windows-x64.zip), распакуйте его и запустите `workshop.exe`. Visual Studio не нужна.
 
 Требуется компилятор C++17 и CMake 3.20 или новее. Сторонних библиотек нет.
 
