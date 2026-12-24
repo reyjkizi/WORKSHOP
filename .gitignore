@@ -1,0 +1,15 @@
+/build/
+/out/
+/.vs/
+*.user
+*.exe
+*.obj
+*.o
+*.pdb
+*.save
+*.save.tmp
+
+/workshop
+
+workshop.lang
+/cmake-build-*/

@@ -1,0 +1,912 @@
+Console output from a complete successful playthrough (Linux / GCC).
+Input sequence: 1, 3, 2, 1, 1, 4, 1, 3, 4, 1, 1, 3, 3, 1, 1, 4, 2, 5, 1, 3, 5, 1, 1, 3, 6, 1, 1, 4, 3, 3, 2, 3, 1, 3, 1, 1, 1, 4, 4, 5, 1, 3, 3, 2, 1, 4, 5, 3, 5, 1, 1, 3, 6, 2, 1, 4, 6, 5, 1, 3, 3, 1, 1, 3, 2, 2, 1, 4, 7, 5, 1, 3, 4, 2, 1, 3, 1, 1, 1, 4, 8, 6, 0
+
+WORKSHOP / ELECTRONICS REPAIR
+Five shifts. Eight customer orders. Keep the business running.
+Plan repairs, buy parts and finish before deadlines.
+
+=====================================================
+DAY 1/5 | Time left: 5h | Cash: 900
+Completed: 0 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [OPEN]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+    Fuse x1 (in stock: 1)
+    Capacitor x2 (in stock: 1)  MISSING 1
+    Parts value: 220 | Gross margin: 200 | To purchase: 80
+
+#2  Portable speaker [OPEN]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+    Battery x1 (in stock: 0)  MISSING 1
+    Connector x1 (in stock: 0)  MISSING 1
+    Parts value: 500 | Gross margin: 350 | To purchase: 500
+
+#3  Game console [OPEN]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+    Cooling fan x1 (in stock: 0)  MISSING 1
+    Thermal paste x1 (in stock: 0)  MISSING 1
+    Parts value: 380 | Gross margin: 200 | To purchase: 380
+
+=====================================================
+DAY 1/5 | Time left: 5h | Cash: 900
+Completed: 0 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 1 | Unit price: 60
+2. Capacitor | Stock: 1 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Capacitor x1 | Total: 80 | Cash after purchase: 820
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 1/5 | Time left: 5h | Cash: 820
+Completed: 0 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [OPEN]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+    Fuse x1 (in stock: 1)
+    Capacitor x2 (in stock: 2)
+    Parts value: 220 | Gross margin: 200 | To purchase: 0
+    Ready to repair.
+
+#2  Portable speaker [OPEN]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+    Battery x1 (in stock: 0)  MISSING 1
+    Connector x1 (in stock: 0)  MISSING 1
+    Parts value: 500 | Gross margin: 350 | To purchase: 500
+
+#3  Game console [OPEN]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+    Cooling fan x1 (in stock: 0)  MISSING 1
+    Thermal paste x1 (in stock: 0)  MISSING 1
+    Parts value: 380 | Gross margin: 200 | To purchase: 380
+Order ID (0 = back): Done.
+Wi-Fi router repaired. +420 credits | -2h
+
+=====================================================
+DAY 1/5 | Time left: 3h | Cash: 1240
+Completed: 1 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Battery x1 | Total: 350 | Cash after purchase: 890
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 1/5 | Time left: 3h | Cash: 890
+Completed: 1 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 1 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Connector x1 | Total: 150 | Cash after purchase: 740
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 1/5 | Time left: 3h | Cash: 740
+Completed: 1 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [DONE]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+
+#2  Portable speaker [OPEN]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+    Battery x1 (in stock: 1)
+    Connector x1 (in stock: 1)
+    Parts value: 500 | Gross margin: 350 | To purchase: 0
+    Ready to repair.
+
+#3  Game console [OPEN]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+    Cooling fan x1 (in stock: 0)  MISSING 1
+    Thermal paste x1 (in stock: 0)  MISSING 1
+    Parts value: 380 | Gross margin: 200 | To purchase: 380
+Order ID (0 = back): Done.
+Portable speaker repaired. +850 credits | -3h
+
+=====================================================
+DAY 1/5 | Time left: 0h | Cash: 1590
+Completed: 2 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> Unused hours will be lost. Orders due today will expire: 0.
+End shift? (1 = yes, 0 = no): Shift 1 closed. Newly missed: 0 | Cash: 1590
+
+=====================================================
+DAY 2/5 | Time left: 5h | Cash: 1590
+Completed: 2 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Cooling fan x1 | Total: 260 | Cash after purchase: 1330
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 2/5 | Time left: 5h | Cash: 1330
+Completed: 2 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 1 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Thermal paste x1 | Total: 120 | Cash after purchase: 1210
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 2/5 | Time left: 5h | Cash: 1210
+Completed: 2 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [DONE]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+
+#2  Portable speaker [DONE]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+
+#3  Game console [OPEN]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+    Cooling fan x1 (in stock: 1)
+    Thermal paste x1 (in stock: 1)
+    Parts value: 380 | Gross margin: 200 | To purchase: 0
+    Ready to repair.
+
+#4  LCD monitor [OPEN]
+    Damaged power supply
+    Due: day 3 | 3h | Payment: 650
+    Capacitor x3 (in stock: 0)  MISSING 3
+    Fuse x1 (in stock: 0)  MISSING 1
+    Parts value: 300 | Gross margin: 350 | To purchase: 300
+
+#5  Audio mixer [OPEN]
+    Broken input sockets
+    Due: day 3 | 2h | Payment: 520
+    Connector x2 (in stock: 0)  MISSING 2
+    Parts value: 300 | Gross margin: 220 | To purchase: 300
+Order ID (0 = back): Done.
+Game console repaired. +580 credits | -2h
+
+=====================================================
+DAY 2/5 | Time left: 3h | Cash: 1790
+Completed: 3 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Capacitor x3 | Total: 240 | Cash after purchase: 1550
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 2/5 | Time left: 3h | Cash: 1550
+Completed: 3 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 3 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Fuse x1 | Total: 60 | Cash after purchase: 1490
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 2/5 | Time left: 3h | Cash: 1490
+Completed: 3 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [DONE]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+
+#2  Portable speaker [DONE]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+
+#3  Game console [DONE]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+
+#4  LCD monitor [OPEN]
+    Damaged power supply
+    Due: day 3 | 3h | Payment: 650
+    Capacitor x3 (in stock: 3)
+    Fuse x1 (in stock: 1)
+    Parts value: 300 | Gross margin: 350 | To purchase: 0
+    Ready to repair.
+
+#5  Audio mixer [OPEN]
+    Broken input sockets
+    Due: day 3 | 2h | Payment: 520
+    Connector x2 (in stock: 0)  MISSING 2
+    Parts value: 300 | Gross margin: 220 | To purchase: 300
+Order ID (0 = back): Done.
+LCD monitor repaired. +650 credits | -3h
+
+=====================================================
+DAY 2/5 | Time left: 0h | Cash: 2140
+Completed: 4 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> Unused hours will be lost. Orders due today will expire: 0.
+End shift? (1 = yes, 0 = no): Shift 2 closed. Newly missed: 0 | Cash: 2140
+
+=====================================================
+DAY 3/5 | Time left: 5h | Cash: 2140
+Completed: 4 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Connector x2 | Total: 300 | Cash after purchase: 1840
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 3/5 | Time left: 5h | Cash: 1840
+Completed: 4 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [DONE]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+
+#2  Portable speaker [DONE]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+
+#3  Game console [DONE]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+
+#4  LCD monitor [DONE]
+    Damaged power supply
+    Due: day 3 | 3h | Payment: 650
+
+#5  Audio mixer [OPEN]
+    Broken input sockets
+    Due: day 3 | 2h | Payment: 520
+    Connector x2 (in stock: 2)
+    Parts value: 300 | Gross margin: 220 | To purchase: 0
+    Ready to repair.
+
+#6  Mini PC [OPEN]
+    Overheating under load
+    Due: day 4 | 3h | Payment: 860
+    Cooling fan x1 (in stock: 0)  MISSING 1
+    Thermal paste x2 (in stock: 0)  MISSING 2
+    Parts value: 500 | Gross margin: 360 | To purchase: 500
+
+#7  Radio receiver [OPEN]
+    Intermittent signal
+    Due: day 4 | 2h | Payment: 550
+    Connector x1 (in stock: 2)
+    Capacitor x2 (in stock: 0)  MISSING 2
+    Parts value: 310 | Gross margin: 240 | To purchase: 160
+Order ID (0 = back): Done.
+Audio mixer repaired. +520 credits | -2h
+
+=====================================================
+DAY 3/5 | Time left: 3h | Cash: 2360
+Completed: 5 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Cooling fan x1 | Total: 260 | Cash after purchase: 2100
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 3/5 | Time left: 3h | Cash: 2100
+Completed: 5 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 1 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Thermal paste x2 | Total: 240 | Cash after purchase: 1860
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 3/5 | Time left: 3h | Cash: 1860
+Completed: 5 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [DONE]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+
+#2  Portable speaker [DONE]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+
+#3  Game console [DONE]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+
+#4  LCD monitor [DONE]
+    Damaged power supply
+    Due: day 3 | 3h | Payment: 650
+
+#5  Audio mixer [DONE]
+    Broken input sockets
+    Due: day 3 | 2h | Payment: 520
+
+#6  Mini PC [OPEN]
+    Overheating under load
+    Due: day 4 | 3h | Payment: 860
+    Cooling fan x1 (in stock: 1)
+    Thermal paste x2 (in stock: 2)
+    Parts value: 500 | Gross margin: 360 | To purchase: 0
+    Ready to repair.
+
+#7  Radio receiver [OPEN]
+    Intermittent signal
+    Due: day 4 | 2h | Payment: 550
+    Connector x1 (in stock: 0)  MISSING 1
+    Capacitor x2 (in stock: 0)  MISSING 2
+    Parts value: 310 | Gross margin: 240 | To purchase: 310
+Order ID (0 = back): Done.
+Mini PC repaired. +860 credits | -3h
+
+=====================================================
+DAY 3/5 | Time left: 0h | Cash: 2720
+Completed: 6 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> Unused hours will be lost. Orders due today will expire: 0.
+End shift? (1 = yes, 0 = no): Shift 3 closed. Newly missed: 0 | Cash: 2720
+
+=====================================================
+DAY 4/5 | Time left: 5h | Cash: 2720
+Completed: 6 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Connector x1 | Total: 150 | Cash after purchase: 2570
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 4/5 | Time left: 5h | Cash: 2570
+Completed: 6 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 1 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Capacitor x2 | Total: 160 | Cash after purchase: 2410
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 4/5 | Time left: 5h | Cash: 2410
+Completed: 6 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [DONE]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+
+#2  Portable speaker [DONE]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+
+#3  Game console [DONE]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+
+#4  LCD monitor [DONE]
+    Damaged power supply
+    Due: day 3 | 3h | Payment: 650
+
+#5  Audio mixer [DONE]
+    Broken input sockets
+    Due: day 3 | 2h | Payment: 520
+
+#6  Mini PC [DONE]
+    Overheating under load
+    Due: day 4 | 3h | Payment: 860
+
+#7  Radio receiver [OPEN]
+    Intermittent signal
+    Due: day 4 | 2h | Payment: 550
+    Connector x1 (in stock: 1)
+    Capacitor x2 (in stock: 2)
+    Parts value: 310 | Gross margin: 240 | To purchase: 0
+    Ready to repair.
+
+#8  Backup power supply [OPEN]
+    Failed battery pack
+    Due: day 5 | 4h | Payment: 1400
+    Battery x2 (in stock: 0)  MISSING 2
+    Fuse x1 (in stock: 0)  MISSING 1
+    Parts value: 760 | Gross margin: 640 | To purchase: 760
+Order ID (0 = back): Done.
+Radio receiver repaired. +550 credits | -2h
+
+=====================================================
+DAY 4/5 | Time left: 3h | Cash: 2960
+Completed: 7 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> Unused hours will be lost. Orders due today will expire: 0.
+End shift? (1 = yes, 0 = no): Shift 4 closed. Newly missed: 0 | Cash: 2960
+
+=====================================================
+DAY 5/5 | Time left: 5h | Cash: 2960
+Completed: 7 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 0 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Battery x2 | Total: 700 | Cash after purchase: 2260
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 5/5 | Time left: 5h | Cash: 2260
+Completed: 7 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+PARTS COUNTER
+1. Fuse | Stock: 0 | Unit price: 60
+2. Capacitor | Stock: 0 | Unit price: 80
+3. Connector | Stock: 0 | Unit price: 150
+4. Battery | Stock: 2 | Unit price: 350
+5. Cooling fan | Stock: 0 | Unit price: 260
+6. Thermal paste | Stock: 0 | Unit price: 120
+Part ID (0 = back): Quantity (0 = back): Fuse x1 | Total: 60 | Cash after purchase: 2200
+Buy? (1 = yes, 0 = no): Done.
+
+=====================================================
+DAY 5/5 | Time left: 5h | Cash: 2200
+Completed: 7 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+3. Buy parts
+4. Complete repair
+5. End shift
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> 
+REPAIR DESK
+
+#1  Wi-Fi router [DONE]
+    Power board failure
+    Due: day 1 | 2h | Payment: 420
+
+#2  Portable speaker [DONE]
+    Battery and charging port fault
+    Due: day 2 | 3h | Payment: 850
+
+#3  Game console [DONE]
+    Cooling system failure
+    Due: day 2 | 2h | Payment: 580
+
+#4  LCD monitor [DONE]
+    Damaged power supply
+    Due: day 3 | 3h | Payment: 650
+
+#5  Audio mixer [DONE]
+    Broken input sockets
+    Due: day 3 | 2h | Payment: 520
+
+#6  Mini PC [DONE]
+    Overheating under load
+    Due: day 4 | 3h | Payment: 860
+
+#7  Radio receiver [DONE]
+    Intermittent signal
+    Due: day 4 | 2h | Payment: 550
+
+#8  Backup power supply [OPEN]
+    Failed battery pack
+    Due: day 5 | 4h | Payment: 1400
+    Battery x2 (in stock: 2)
+    Fuse x1 (in stock: 1)
+    Parts value: 760 | Gross margin: 640 | To purchase: 0
+    Ready to repair.
+Order ID (0 = back): Done.
+Backup power supply repaired. +1400 credits | -4h
+
+=====================================================
+WEEK CLOSED | TARGET MET
+Final cash: 3600 | Repairs: 8 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> Game saved.
+
+=====================================================
+WEEK CLOSED | TARGET MET
+Final cash: 3600 | Repairs: 8 | Missed: 0
+Goal: 6 repairs and 2500 cash by closing.
+=====================================================
+1. Repair desk
+2. Inventory
+6. Save game
+7. Load game
+8. Language / Язык
+9. New game
+0. Exit
+> Workshop closed.
