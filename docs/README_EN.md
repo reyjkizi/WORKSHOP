@@ -1,13 +1,13 @@
 <div align="center">
 
 # WORKSHOP
-**Electronics repair shop · C++17 console management game**
+**Electronics repair shop · C++ console management game**
 
 Five shifts. Eight repair orders. One small business to keep afloat.
 
 [![Release](https://img.shields.io/badge/version-1.1.0-2ea44f)](https://github.com/reyjkizi/WORKSHOP/releases)
 [![Build and test](https://github.com/reyjkizi/WORKSHOP/actions/workflows/ci.yml/badge.svg)](https://github.com/reyjkizi/WORKSHOP/actions/workflows/ci.yml)
-[![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)](#build-and-run)
+[![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=cplusplus&logoColor=white)](#build-and-run)
 [![CMake](https://img.shields.io/badge/CMake-3.20%2B-064F8C?logo=cmake&logoColor=white)](#build-and-run)
 [![Languages](https://img.shields.io/badge/Language-EN%20%7C%20RU-687386)](#language)
 
@@ -56,7 +56,7 @@ Select **8. Language / Язык** in the main menu. All regular menus, parts, or
 
 **Ready-to-play Windows build:** [download the ZIP](https://github.com/reyjkizi/WORKSHOP/releases/download/v1.1.0/WORKSHOP-Windows-x64.zip), extract it, and run `workshop.exe`. Visual Studio is not required.
 
-Requirements: a C++17 compiler and CMake 3.20 or newer. No third-party runtime dependencies.
+Requirements: a modern C++ compiler and CMake 3.20 or newer. No third-party runtime dependencies.
 
 ### Windows · Visual Studio 2022
 
