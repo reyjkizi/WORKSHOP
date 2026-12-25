@@ -2,13 +2,13 @@
 
 # WORKSHOP
 
-**Симулятор мастерской по ремонту электроники на C++17**
+**Симулятор мастерской по ремонту электроники на C++**
 
 Пять рабочих смен · Восемь заказов · Ограниченный бюджет
 
 [![Версия](https://img.shields.io/badge/version-1.1.0-2ea44f)](https://github.com/reyjkizi/WORKSHOP/releases)
 [![Сборка и тесты](https://github.com/reyjkizi/WORKSHOP/actions/workflows/ci.yml/badge.svg)](https://github.com/reyjkizi/WORKSHOP/actions/workflows/ci.yml)
-[![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)](#сборка-и-запуск)
+[![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=cplusplus&logoColor=white)](#сборка-и-запуск)
 [![CMake](https://img.shields.io/badge/CMake-3.20%2B-064F8C?logo=cmake&logoColor=white)](#сборка-и-запуск)
 [![Языки](https://img.shields.io/badge/Language-RU%20%7C%20EN-687386)](#язык)
 
@@ -57,7 +57,7 @@
 
 **Готовая версия для Windows:** [скачайте ZIP](https://github.com/reyjkizi/WORKSHOP/releases/download/v1.1.0/WORKSHOP-Windows-x64.zip), распакуйте его и запустите `workshop.exe`. Visual Studio не нужна.
 
-Требуется компилятор C++17 и CMake 3.20 или новее. Сторонних библиотек нет.
+Требуется современный компилятор C++ и CMake 3.20 или новее. Сторонних библиотек нет.
 
 ### Windows · Visual Studio 2022 / 2026
 
